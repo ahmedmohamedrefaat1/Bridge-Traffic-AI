@@ -211,10 +211,10 @@ Latest verified run:
 
 ---
 
-## 12. Author
+## Author & Contact
 
-**Ahmed Mohamed Refaat**
-- GitHub: [https://github.com/ahmedmohamedrefaat1](https://github.com/ahmedmohamedrefaat1)
-- LinkedIn: [https://www.linkedin.com/in/ahmedmohamedrefaat1/](https://www.linkedin.com/in/ahmedmohamedrefaat1/)
+**Ahmed Mohamed Refaat** ·
+[LinkedIn](https://www.linkedin.com/in/ahmedmohamedrefaat1/) ·
+[GitHub](https://github.com/ahmedmohamedrefaat1)
 
 Licensed under the [MIT License](LICENSE).
